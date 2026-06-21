@@ -1,23 +1,16 @@
-#import <iostream>
+#include <iostream>
 
-class Point {
-  public:
-    int x;
-    int y;
-    Point() {
-      x = 6;
-      y = 7;
-    }
+#include <QApplication>
+#include <QPushButton>
 
-};
+int main(int argc, char **argv)
+{
+ QApplication app (argc, argv);
 
+ QPushButton button;
+ button.setText("My text");
+ button.setToolTip("A tooltip");
+ button.show();
 
-int main() {
-  std::cout << "\x1b[2J\x1b[?25l" << std::endl;
-  Point x;
-
-  
-  return 0;
+ return app.exec();
 }
-
-
